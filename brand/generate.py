@@ -38,6 +38,7 @@ PICTOGRAMS = {
     "weft-website": '<rect x="5" y="6" width="14" height="12" rx="1.5"/><path d="M5 10H19"/>',  # browser window
     "weft-agent": '<path d="M6.5 9H17M14 6L17 9L14 12M17.5 15H7M10 12L7 15L10 18"/>',  # two arrows: exchange, sync
     "weft-cli": '<path d="M6.5 8L10.5 12L6.5 16M12.5 16.5H17.5"/>',  # terminal prompt
+    "weft-cm5-carrier": '<rect x="4.5" y="6.5" width="15" height="11" rx="1"/><rect x="7.5" y="9.5" width="6" height="5" rx="0.5"/><path d="M16.5 9.8V9.9M16.5 14.1V14.2"/>',  # board: module and a pin header
 }
 # Badge: centre and radius on the 48-unit grid, plus the background ring that separates it.
 BADGE_C, BADGE_R, BADGE_RING = 36.5, 11, 1.5
@@ -53,6 +54,7 @@ REPOS = [
     ("weft-website", "theweft.org: static site served by Cloudflare"),
     ("weft-agent", "Linux device and gateway agent: transport, decider and executor around weft-verifier"),
     ("weft-cli", "Operator tool: keys, signed documents and dry runs for weft"),
+    ("weft-cm5-carrier", "CM5 carrier that exposes every signal, with a supervisor so an agent can power, flash and watch the module"),
 ]
 
 # Mark geometry on a 48-unit grid: 2x2 plain weave, square ends, real gaps.
